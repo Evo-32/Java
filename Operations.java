@@ -12,5 +12,14 @@ public class Operations {
          peopleInRoom--;
 
         System.out.println(peopleInRoom);
+
+         // add 50 to savings
+        int savings = 100; 
+        savings += 50;
+        System.out.println("Total savings: " + savings);
+
+        //comparing
+        int age = 16;
+        System.out.println( age > 18);
     }
 }
